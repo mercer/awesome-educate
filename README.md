@@ -38,6 +38,7 @@
 ## Skills General
 
 - [Treehouse](https://teamtreehouse.com/)
+- [AI Flashcard Maker](https://www.ai-flashcard.com/)
 - [Memrise](http://www.memrise.com/)
 - [Skillshare](http://www.skillshare.com/)
 - [Udemy](https://www.udemy.com/)

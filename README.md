@@ -32,6 +32,7 @@
 
 - [Babbel](http://www.babbel.com/)
 - [Duolingo](https://www.duolingo.com/)
+- [JLPT Read](https://jlptread.com/articles)
 - [Lingualia](http://www.lingualia.com/)
 - [Livemocha](http://livemocha.com/)
 

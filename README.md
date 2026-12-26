@@ -48,6 +48,7 @@
 - [Instructables](http://www.instructables.com/)
 - [Videojug](http://www.videojug.com/)
 - [GradeStack](http://gradestack.com/)
+- [MazePDF](https://mazepdf.com/kdp-maze-book-generator/) - Free browser-based 300 DPI printable maze worksheet and puzzle book generator for educators, homeschooling, and spatial-reasoning practice.
 
 ## Skills Programming & Creative
 

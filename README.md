@@ -32,6 +32,7 @@
 
 - [Babbel](http://www.babbel.com/)
 - [Duolingo](https://www.duolingo.com/)
+- [Lingo Arena](https://lingo-arena.com/)
 - [Lingualia](http://www.lingualia.com/)
 - [Livemocha](http://livemocha.com/)
 
